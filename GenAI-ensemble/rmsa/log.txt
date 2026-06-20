@@ -1,0 +1,285 @@
+seed=0 model=model_1_ptm recycle=0 plddt=0.876 ptm=0.798
+seed=0 model=model_1_ptm recycle=1 plddt=0.901 ptm=0.820 rmsd_tol=1.539
+seed=0 model=model_1_ptm recycle=2 plddt=0.944 ptm=0.858 rmsd_tol=0.604
+seed=0 model=model_1_ptm recycle=3 plddt=0.947 ptm=0.861 rmsd_tol=0.413
+seed=0 model=model_2_ptm recycle=0 plddt=0.892 ptm=0.816
+seed=0 model=model_2_ptm recycle=1 plddt=0.946 ptm=0.872 rmsd_tol=0.683
+seed=0 model=model_2_ptm recycle=2 plddt=0.952 ptm=0.871 rmsd_tol=0.179
+seed=0 model=model_3_ptm recycle=0 plddt=0.777 ptm=0.702
+seed=0 model=model_3_ptm recycle=1 plddt=0.938 ptm=0.867 rmsd_tol=1.556
+seed=0 model=model_3_ptm recycle=2 plddt=0.927 ptm=0.856 rmsd_tol=0.417
+seed=0 model=model_4_ptm recycle=0 plddt=0.889 ptm=0.801
+seed=0 model=model_4_ptm recycle=1 plddt=0.958 ptm=0.881 rmsd_tol=0.738
+seed=0 model=model_4_ptm recycle=2 plddt=0.951 ptm=0.869 rmsd_tol=0.228
+seed=0 model=model_5_ptm recycle=0 plddt=0.908 ptm=0.847
+seed=0 model=model_5_ptm recycle=1 plddt=0.952 ptm=0.878 rmsd_tol=0.748
+seed=0 model=model_5_ptm recycle=2 plddt=0.942 ptm=0.861 rmsd_tol=0.498
+seed=1 model=model_1_ptm recycle=0 plddt=0.788 ptm=0.719
+seed=1 model=model_1_ptm recycle=1 plddt=0.831 ptm=0.775 rmsd_tol=2.662
+seed=1 model=model_1_ptm recycle=2 plddt=0.858 ptm=0.802 rmsd_tol=1.965
+seed=1 model=model_1_ptm recycle=3 plddt=0.860 ptm=0.790 rmsd_tol=1.630
+seed=1 model=model_1_ptm recycle=4 plddt=0.861 ptm=0.801 rmsd_tol=2.629
+seed=1 model=model_1_ptm recycle=5 plddt=0.889 ptm=0.837 rmsd_tol=1.681
+seed=1 model=model_1_ptm recycle=6 plddt=0.905 ptm=0.855 rmsd_tol=1.010
+seed=1 model=model_2_ptm recycle=0 plddt=0.796 ptm=0.761
+seed=1 model=model_2_ptm recycle=1 plddt=0.940 ptm=0.875 rmsd_tol=2.150
+seed=1 model=model_2_ptm recycle=2 plddt=0.945 ptm=0.870 rmsd_tol=0.303
+seed=1 model=model_3_ptm recycle=0 plddt=0.778 ptm=0.711
+seed=1 model=model_3_ptm recycle=1 plddt=0.915 ptm=0.838 rmsd_tol=2.266
+seed=1 model=model_3_ptm recycle=2 plddt=0.924 ptm=0.840 rmsd_tol=0.356
+seed=1 model=model_4_ptm recycle=0 plddt=0.878 ptm=0.795
+seed=1 model=model_4_ptm recycle=1 plddt=0.949 ptm=0.868 rmsd_tol=0.898
+seed=1 model=model_4_ptm recycle=2 plddt=0.957 ptm=0.878 rmsd_tol=0.623
+seed=1 model=model_4_ptm recycle=3 plddt=0.957 ptm=0.870 rmsd_tol=0.187
+seed=1 model=model_5_ptm recycle=0 plddt=0.923 ptm=0.847
+seed=1 model=model_5_ptm recycle=1 plddt=0.959 ptm=0.884 rmsd_tol=0.512
+seed=1 model=model_5_ptm recycle=2 plddt=0.961 ptm=0.887 rmsd_tol=0.270
+seed=2 model=model_1_ptm recycle=0 plddt=0.809 ptm=0.748
+seed=2 model=model_1_ptm recycle=1 plddt=0.940 ptm=0.854 rmsd_tol=1.264
+seed=2 model=model_1_ptm recycle=2 plddt=0.948 ptm=0.866 rmsd_tol=0.340
+seed=2 model=model_2_ptm recycle=0 plddt=0.781 ptm=0.725
+seed=2 model=model_2_ptm recycle=1 plddt=0.943 ptm=0.867 rmsd_tol=1.384
+seed=2 model=model_2_ptm recycle=2 plddt=0.949 ptm=0.876 rmsd_tol=0.473
+seed=2 model=model_3_ptm recycle=0 plddt=0.820 ptm=0.729
+seed=2 model=model_3_ptm recycle=1 plddt=0.921 ptm=0.838 rmsd_tol=1.267
+seed=2 model=model_3_ptm recycle=2 plddt=0.942 ptm=0.859 rmsd_tol=1.082
+seed=2 model=model_3_ptm recycle=3 plddt=0.953 ptm=0.872 rmsd_tol=0.320
+seed=2 model=model_4_ptm recycle=0 plddt=0.896 ptm=0.823
+seed=2 model=model_4_ptm recycle=1 plddt=0.944 ptm=0.870 rmsd_tol=0.812
+seed=2 model=model_4_ptm recycle=2 plddt=0.956 ptm=0.873 rmsd_tol=0.278
+seed=2 model=model_5_ptm recycle=0 plddt=0.828 ptm=0.770
+seed=2 model=model_5_ptm recycle=1 plddt=0.934 ptm=0.871 rmsd_tol=2.218
+seed=2 model=model_5_ptm recycle=2 plddt=0.949 ptm=0.863 rmsd_tol=0.555
+seed=2 model=model_5_ptm recycle=3 plddt=0.951 ptm=0.868 rmsd_tol=0.201
+seed=3 model=model_1_ptm recycle=0 plddt=0.836 ptm=0.770
+seed=3 model=model_1_ptm recycle=1 plddt=0.941 ptm=0.852 rmsd_tol=0.926
+seed=3 model=model_1_ptm recycle=2 plddt=0.949 ptm=0.864 rmsd_tol=0.290
+seed=3 model=model_2_ptm recycle=0 plddt=0.862 ptm=0.801
+seed=3 model=model_2_ptm recycle=1 plddt=0.945 ptm=0.874 rmsd_tol=1.125
+seed=3 model=model_2_ptm recycle=2 plddt=0.951 ptm=0.869 rmsd_tol=0.327
+seed=3 model=model_3_ptm recycle=0 plddt=0.825 ptm=0.767
+seed=3 model=model_3_ptm recycle=1 plddt=0.914 ptm=0.838 rmsd_tol=1.545
+seed=3 model=model_3_ptm recycle=2 plddt=0.938 ptm=0.866 rmsd_tol=0.504
+seed=3 model=model_3_ptm recycle=3 plddt=0.953 ptm=0.885 rmsd_tol=0.387
+seed=3 model=model_4_ptm recycle=0 plddt=0.891 ptm=0.816
+seed=3 model=model_4_ptm recycle=1 plddt=0.939 ptm=0.852 rmsd_tol=0.703
+seed=3 model=model_4_ptm recycle=2 plddt=0.952 ptm=0.869 rmsd_tol=0.354
+seed=3 model=model_5_ptm recycle=0 plddt=0.889 ptm=0.795
+seed=3 model=model_5_ptm recycle=1 plddt=0.950 ptm=0.881 rmsd_tol=0.882
+seed=3 model=model_5_ptm recycle=2 plddt=0.939 ptm=0.854 rmsd_tol=0.432
+seed=4 model=model_1_ptm recycle=0 plddt=0.780 ptm=0.715
+seed=4 model=model_1_ptm recycle=1 plddt=0.905 ptm=0.829 rmsd_tol=1.971
+seed=4 model=model_1_ptm recycle=2 plddt=0.953 ptm=0.874 rmsd_tol=0.685
+seed=4 model=model_1_ptm recycle=3 plddt=0.960 ptm=0.883 rmsd_tol=0.205
+seed=4 model=model_2_ptm recycle=0 plddt=0.702 ptm=0.651
+seed=4 model=model_2_ptm recycle=1 plddt=0.828 ptm=0.770 rmsd_tol=4.359
+seed=4 model=model_2_ptm recycle=2 plddt=0.872 ptm=0.820 rmsd_tol=2.148
+seed=4 model=model_2_ptm recycle=3 plddt=0.929 ptm=0.861 rmsd_tol=4.171
+seed=4 model=model_2_ptm recycle=4 plddt=0.950 ptm=0.868 rmsd_tol=0.463
+seed=4 model=model_3_ptm recycle=0 plddt=0.733 ptm=0.657
+seed=4 model=model_3_ptm recycle=1 plddt=0.874 ptm=0.773 rmsd_tol=2.762
+seed=4 model=model_3_ptm recycle=2 plddt=0.848 ptm=0.763 rmsd_tol=1.657
+seed=4 model=model_3_ptm recycle=3 plddt=0.944 ptm=0.857 rmsd_tol=0.773
+seed=4 model=model_3_ptm recycle=4 plddt=0.936 ptm=0.845 rmsd_tol=0.322
+seed=4 model=model_4_ptm recycle=0 plddt=0.891 ptm=0.823
+seed=4 model=model_4_ptm recycle=1 plddt=0.950 ptm=0.868 rmsd_tol=0.654
+seed=4 model=model_4_ptm recycle=2 plddt=0.954 ptm=0.867 rmsd_tol=0.337
+seed=4 model=model_5_ptm recycle=0 plddt=0.907 ptm=0.838
+seed=4 model=model_5_ptm recycle=1 plddt=0.938 ptm=0.859 rmsd_tol=0.610
+seed=4 model=model_5_ptm recycle=2 plddt=0.950 ptm=0.877 rmsd_tol=0.344
+seed=5 model=model_1_ptm recycle=0 plddt=0.798 ptm=0.732
+seed=5 model=model_1_ptm recycle=1 plddt=0.837 ptm=0.780 rmsd_tol=2.396
+seed=5 model=model_1_ptm recycle=2 plddt=0.868 ptm=0.804 rmsd_tol=1.927
+seed=5 model=model_1_ptm recycle=3 plddt=0.869 ptm=0.814 rmsd_tol=2.805
+seed=5 model=model_1_ptm recycle=4 plddt=0.893 ptm=0.838 rmsd_tol=1.533
+seed=5 model=model_1_ptm recycle=5 plddt=0.892 ptm=0.836 rmsd_tol=0.391
+seed=5 model=model_2_ptm recycle=0 plddt=0.852 ptm=0.760
+seed=5 model=model_2_ptm recycle=1 plddt=0.946 ptm=0.875 rmsd_tol=1.735
+seed=5 model=model_2_ptm recycle=2 plddt=0.938 ptm=0.865 rmsd_tol=0.499
+seed=5 model=model_3_ptm recycle=0 plddt=0.685 ptm=0.542
+seed=5 model=model_3_ptm recycle=1 plddt=0.892 ptm=0.790 rmsd_tol=2.421
+seed=5 model=model_3_ptm recycle=2 plddt=0.935 ptm=0.859 rmsd_tol=1.891
+seed=5 model=model_3_ptm recycle=3 plddt=0.937 ptm=0.845 rmsd_tol=0.640
+seed=5 model=model_3_ptm recycle=4 plddt=0.950 ptm=0.866 rmsd_tol=0.364
+seed=5 model=model_4_ptm recycle=0 plddt=0.891 ptm=0.815
+seed=5 model=model_4_ptm recycle=1 plddt=0.956 ptm=0.878 rmsd_tol=0.904
+seed=5 model=model_4_ptm recycle=2 plddt=0.955 ptm=0.868 rmsd_tol=0.214
+seed=5 model=model_5_ptm recycle=0 plddt=0.866 ptm=0.798
+seed=5 model=model_5_ptm recycle=1 plddt=0.959 ptm=0.889 rmsd_tol=0.749
+seed=5 model=model_5_ptm recycle=2 plddt=0.957 ptm=0.877 rmsd_tol=0.405
+seed=6 model=model_1_ptm recycle=0 plddt=0.760 ptm=0.699
+seed=6 model=model_1_ptm recycle=1 plddt=0.817 ptm=0.755 rmsd_tol=2.410
+seed=6 model=model_1_ptm recycle=2 plddt=0.876 ptm=0.824 rmsd_tol=1.591
+seed=6 model=model_1_ptm recycle=3 plddt=0.892 ptm=0.837 rmsd_tol=0.992
+seed=6 model=model_1_ptm recycle=4 plddt=0.896 ptm=0.837 rmsd_tol=0.649
+seed=6 model=model_1_ptm recycle=5 plddt=0.882 ptm=0.816 rmsd_tol=0.570
+seed=6 model=model_1_ptm recycle=6 plddt=0.883 ptm=0.799 rmsd_tol=0.469
+seed=6 model=model_2_ptm recycle=0 plddt=0.841 ptm=0.779
+seed=6 model=model_2_ptm recycle=1 plddt=0.924 ptm=0.854 rmsd_tol=1.502
+seed=6 model=model_2_ptm recycle=2 plddt=0.927 ptm=0.847 rmsd_tol=0.355
+seed=6 model=model_3_ptm recycle=0 plddt=0.634 ptm=0.427
+seed=6 model=model_3_ptm recycle=1 plddt=0.706 ptm=0.663 rmsd_tol=9.412
+seed=6 model=model_3_ptm recycle=2 plddt=0.914 ptm=0.845 rmsd_tol=3.010
+seed=6 model=model_3_ptm recycle=3 plddt=0.940 ptm=0.863 rmsd_tol=0.388
+seed=6 model=model_4_ptm recycle=0 plddt=0.894 ptm=0.835
+seed=6 model=model_4_ptm recycle=1 plddt=0.959 ptm=0.887 rmsd_tol=0.748
+seed=6 model=model_4_ptm recycle=2 plddt=0.959 ptm=0.881 rmsd_tol=0.257
+seed=6 model=model_5_ptm recycle=0 plddt=0.921 ptm=0.854
+seed=6 model=model_5_ptm recycle=1 plddt=0.964 ptm=0.886 rmsd_tol=0.397
+seed=7 model=model_1_ptm recycle=0 plddt=0.730 ptm=0.657
+seed=7 model=model_1_ptm recycle=1 plddt=0.860 ptm=0.796 rmsd_tol=3.315
+seed=7 model=model_1_ptm recycle=2 plddt=0.951 ptm=0.869 rmsd_tol=1.079
+seed=7 model=model_1_ptm recycle=3 plddt=0.954 ptm=0.871 rmsd_tol=0.322
+seed=7 model=model_2_ptm recycle=0 plddt=0.833 ptm=0.775
+seed=7 model=model_2_ptm recycle=1 plddt=0.945 ptm=0.870 rmsd_tol=1.600
+seed=7 model=model_2_ptm recycle=2 plddt=0.946 ptm=0.867 rmsd_tol=0.315
+seed=7 model=model_3_ptm recycle=0 plddt=0.751 ptm=0.678
+seed=7 model=model_3_ptm recycle=1 plddt=0.908 ptm=0.830 rmsd_tol=2.176
+seed=7 model=model_3_ptm recycle=2 plddt=0.937 ptm=0.866 rmsd_tol=0.507
+seed=7 model=model_3_ptm recycle=3 plddt=0.938 ptm=0.856 rmsd_tol=0.362
+seed=7 model=model_4_ptm recycle=0 plddt=0.903 ptm=0.830
+seed=7 model=model_4_ptm recycle=1 plddt=0.956 ptm=0.876 rmsd_tol=1.307
+seed=7 model=model_4_ptm recycle=2 plddt=0.955 ptm=0.867 rmsd_tol=0.393
+seed=7 model=model_5_ptm recycle=0 plddt=0.926 ptm=0.856
+seed=7 model=model_5_ptm recycle=1 plddt=0.958 ptm=0.882 rmsd_tol=0.667
+seed=7 model=model_5_ptm recycle=2 plddt=0.955 ptm=0.868 rmsd_tol=0.211
+seed=8 model=model_1_ptm recycle=0 plddt=0.831 ptm=0.763
+seed=8 model=model_1_ptm recycle=1 plddt=0.896 ptm=0.825 rmsd_tol=1.710
+seed=8 model=model_1_ptm recycle=2 plddt=0.937 ptm=0.855 rmsd_tol=0.564
+seed=8 model=model_1_ptm recycle=3 plddt=0.945 ptm=0.875 rmsd_tol=0.344
+seed=8 model=model_2_ptm recycle=0 plddt=0.805 ptm=0.735
+seed=8 model=model_2_ptm recycle=1 plddt=0.873 ptm=0.805 rmsd_tol=0.839
+seed=8 model=model_2_ptm recycle=2 plddt=0.880 ptm=0.788 rmsd_tol=0.691
+seed=8 model=model_2_ptm recycle=3 plddt=0.944 ptm=0.865 rmsd_tol=0.848
+seed=8 model=model_2_ptm recycle=4 plddt=0.955 ptm=0.875 rmsd_tol=0.223
+seed=8 model=model_3_ptm recycle=0 plddt=0.800 ptm=0.749
+seed=8 model=model_3_ptm recycle=1 plddt=0.938 ptm=0.868 rmsd_tol=2.547
+seed=8 model=model_3_ptm recycle=2 plddt=0.921 ptm=0.839 rmsd_tol=0.503
+seed=8 model=model_3_ptm recycle=3 plddt=0.943 ptm=0.865 rmsd_tol=0.432
+seed=8 model=model_4_ptm recycle=0 plddt=0.900 ptm=0.824
+seed=8 model=model_4_ptm recycle=1 plddt=0.956 ptm=0.874 rmsd_tol=0.710
+seed=8 model=model_4_ptm recycle=2 plddt=0.959 ptm=0.871 rmsd_tol=0.398
+seed=8 model=model_5_ptm recycle=0 plddt=0.932 ptm=0.860
+seed=8 model=model_5_ptm recycle=1 plddt=0.955 ptm=0.879 rmsd_tol=0.766
+seed=8 model=model_5_ptm recycle=2 plddt=0.963 ptm=0.893 rmsd_tol=0.279
+seed=9 model=model_1_ptm recycle=0 plddt=0.811 ptm=0.739
+seed=9 model=model_1_ptm recycle=1 plddt=0.928 ptm=0.852 rmsd_tol=1.283
+seed=9 model=model_1_ptm recycle=2 plddt=0.941 ptm=0.857 rmsd_tol=0.553
+seed=9 model=model_1_ptm recycle=3 plddt=0.933 ptm=0.843 rmsd_tol=0.463
+seed=9 model=model_2_ptm recycle=0 plddt=0.883 ptm=0.808
+seed=9 model=model_2_ptm recycle=1 plddt=0.950 ptm=0.871 rmsd_tol=1.103
+seed=9 model=model_2_ptm recycle=2 plddt=0.953 ptm=0.871 rmsd_tol=0.312
+seed=9 model=model_3_ptm recycle=0 plddt=0.797 ptm=0.730
+seed=9 model=model_3_ptm recycle=1 plddt=0.937 ptm=0.870 rmsd_tol=1.320
+seed=9 model=model_3_ptm recycle=2 plddt=0.939 ptm=0.864 rmsd_tol=0.453
+seed=9 model=model_4_ptm recycle=0 plddt=0.917 ptm=0.847
+seed=9 model=model_4_ptm recycle=1 plddt=0.959 ptm=0.884 rmsd_tol=0.824
+seed=9 model=model_4_ptm recycle=2 plddt=0.956 ptm=0.870 rmsd_tol=0.345
+seed=9 model=model_5_ptm recycle=0 plddt=0.884 ptm=0.810
+seed=9 model=model_5_ptm recycle=1 plddt=0.946 ptm=0.861 rmsd_tol=0.947
+seed=9 model=model_5_ptm recycle=2 plddt=0.953 ptm=0.879 rmsd_tol=0.603
+seed=9 model=model_5_ptm recycle=3 plddt=0.946 ptm=0.861 rmsd_tol=0.315
+seed=10 model=model_1_ptm recycle=0 plddt=0.772 ptm=0.712
+seed=10 model=model_1_ptm recycle=1 plddt=0.922 ptm=0.847 rmsd_tol=1.861
+seed=10 model=model_1_ptm recycle=2 plddt=0.935 ptm=0.846 rmsd_tol=0.446
+seed=10 model=model_2_ptm recycle=0 plddt=0.844 ptm=0.780
+seed=10 model=model_2_ptm recycle=1 plddt=0.946 ptm=0.876 rmsd_tol=1.629
+seed=10 model=model_2_ptm recycle=2 plddt=0.948 ptm=0.871 rmsd_tol=0.242
+seed=10 model=model_3_ptm recycle=0 plddt=0.827 ptm=0.749
+seed=10 model=model_3_ptm recycle=1 plddt=0.933 ptm=0.863 rmsd_tol=1.442
+seed=10 model=model_3_ptm recycle=2 plddt=0.947 ptm=0.871 rmsd_tol=0.420
+seed=10 model=model_4_ptm recycle=0 plddt=0.927 ptm=0.848
+seed=10 model=model_4_ptm recycle=1 plddt=0.959 ptm=0.884 rmsd_tol=0.966
+seed=10 model=model_4_ptm recycle=2 plddt=0.961 ptm=0.880 rmsd_tol=0.293
+seed=10 model=model_5_ptm recycle=0 plddt=0.930 ptm=0.871
+seed=10 model=model_5_ptm recycle=1 plddt=0.963 ptm=0.887 rmsd_tol=0.441
+seed=11 model=model_1_ptm recycle=0 plddt=0.786 ptm=0.706
+seed=11 model=model_1_ptm recycle=1 plddt=0.916 ptm=0.828 rmsd_tol=1.629
+seed=11 model=model_1_ptm recycle=2 plddt=0.940 ptm=0.854 rmsd_tol=0.526
+seed=11 model=model_1_ptm recycle=3 plddt=0.943 ptm=0.865 rmsd_tol=0.545
+seed=11 model=model_1_ptm recycle=4 plddt=0.933 ptm=0.846 rmsd_tol=0.323
+seed=11 model=model_2_ptm recycle=0 plddt=0.815 ptm=0.737
+seed=11 model=model_2_ptm recycle=1 plddt=0.942 ptm=0.860 rmsd_tol=1.529
+seed=11 model=model_2_ptm recycle=2 plddt=0.956 ptm=0.878 rmsd_tol=0.590
+seed=11 model=model_2_ptm recycle=3 plddt=0.950 ptm=0.867 rmsd_tol=0.239
+seed=11 model=model_3_ptm recycle=0 plddt=0.801 ptm=0.743
+seed=11 model=model_3_ptm recycle=1 plddt=0.932 ptm=0.860 rmsd_tol=1.942
+seed=11 model=model_3_ptm recycle=2 plddt=0.950 ptm=0.877 rmsd_tol=0.407
+seed=11 model=model_4_ptm recycle=0 plddt=0.867 ptm=0.769
+seed=11 model=model_4_ptm recycle=1 plddt=0.948 ptm=0.873 rmsd_tol=0.818
+seed=11 model=model_4_ptm recycle=2 plddt=0.955 ptm=0.874 rmsd_tol=0.285
+seed=11 model=model_5_ptm recycle=0 plddt=0.922 ptm=0.852
+seed=11 model=model_5_ptm recycle=1 plddt=0.943 ptm=0.866 rmsd_tol=0.743
+seed=11 model=model_5_ptm recycle=2 plddt=0.947 ptm=0.870 rmsd_tol=0.368
+seed=12 model=model_1_ptm recycle=0 plddt=0.784 ptm=0.718
+seed=12 model=model_1_ptm recycle=1 plddt=0.940 ptm=0.846 rmsd_tol=2.889
+seed=12 model=model_1_ptm recycle=2 plddt=0.944 ptm=0.856 rmsd_tol=0.811
+seed=12 model=model_1_ptm recycle=3 plddt=0.950 ptm=0.861 rmsd_tol=0.329
+seed=12 model=model_2_ptm recycle=0 plddt=0.846 ptm=0.788
+seed=12 model=model_2_ptm recycle=1 plddt=0.941 ptm=0.874 rmsd_tol=1.541
+seed=12 model=model_2_ptm recycle=2 plddt=0.948 ptm=0.870 rmsd_tol=0.426
+seed=12 model=model_3_ptm recycle=0 plddt=0.767 ptm=0.707
+seed=12 model=model_3_ptm recycle=1 plddt=0.935 ptm=0.860 rmsd_tol=1.709
+seed=12 model=model_3_ptm recycle=2 plddt=0.948 ptm=0.873 rmsd_tol=0.451
+seed=12 model=model_4_ptm recycle=0 plddt=0.903 ptm=0.820
+seed=12 model=model_4_ptm recycle=1 plddt=0.943 ptm=0.870 rmsd_tol=1.630
+seed=12 model=model_4_ptm recycle=2 plddt=0.946 ptm=0.859 rmsd_tol=0.438
+seed=12 model=model_5_ptm recycle=0 plddt=0.870 ptm=0.813
+seed=12 model=model_5_ptm recycle=1 plddt=0.957 ptm=0.884 rmsd_tol=0.975
+seed=12 model=model_5_ptm recycle=2 plddt=0.964 ptm=0.890 rmsd_tol=0.517
+seed=12 model=model_5_ptm recycle=3 plddt=0.960 ptm=0.877 rmsd_tol=0.175
+seed=13 model=model_1_ptm recycle=0 plddt=0.854 ptm=0.788
+seed=13 model=model_1_ptm recycle=1 plddt=0.935 ptm=0.857 rmsd_tol=0.994
+seed=13 model=model_1_ptm recycle=2 plddt=0.946 ptm=0.865 rmsd_tol=0.736
+seed=13 model=model_1_ptm recycle=3 plddt=0.944 ptm=0.861 rmsd_tol=0.327
+seed=13 model=model_2_ptm recycle=0 plddt=0.768 ptm=0.717
+seed=13 model=model_2_ptm recycle=1 plddt=0.941 ptm=0.868 rmsd_tol=1.640
+seed=13 model=model_2_ptm recycle=2 plddt=0.939 ptm=0.861 rmsd_tol=0.366
+seed=13 model=model_3_ptm recycle=0 plddt=0.732 ptm=0.679
+seed=13 model=model_3_ptm recycle=1 plddt=0.920 ptm=0.845 rmsd_tol=5.019
+seed=13 model=model_3_ptm recycle=2 plddt=0.931 ptm=0.827 rmsd_tol=0.919
+seed=13 model=model_3_ptm recycle=3 plddt=0.948 ptm=0.869 rmsd_tol=0.530
+seed=13 model=model_3_ptm recycle=4 plddt=0.952 ptm=0.875 rmsd_tol=0.438
+seed=13 model=model_4_ptm recycle=0 plddt=0.894 ptm=0.824
+seed=13 model=model_4_ptm recycle=1 plddt=0.943 ptm=0.871 rmsd_tol=0.722
+seed=13 model=model_4_ptm recycle=2 plddt=0.950 ptm=0.871 rmsd_tol=0.814
+seed=13 model=model_4_ptm recycle=3 plddt=0.948 ptm=0.857 rmsd_tol=0.259
+seed=13 model=model_5_ptm recycle=0 plddt=0.915 ptm=0.850
+seed=13 model=model_5_ptm recycle=1 plddt=0.958 ptm=0.885 rmsd_tol=0.804
+seed=13 model=model_5_ptm recycle=2 plddt=0.960 ptm=0.878 rmsd_tol=0.332
+seed=14 model=model_1_ptm recycle=0 plddt=0.733 ptm=0.668
+seed=14 model=model_1_ptm recycle=1 plddt=0.935 ptm=0.852 rmsd_tol=1.585
+seed=14 model=model_1_ptm recycle=2 plddt=0.952 ptm=0.868 rmsd_tol=0.483
+seed=14 model=model_2_ptm recycle=0 plddt=0.758 ptm=0.698
+seed=14 model=model_2_ptm recycle=1 plddt=0.856 ptm=0.755 rmsd_tol=2.111
+seed=14 model=model_2_ptm recycle=2 plddt=0.941 ptm=0.856 rmsd_tol=0.989
+seed=14 model=model_2_ptm recycle=3 plddt=0.947 ptm=0.861 rmsd_tol=0.949
+seed=14 model=model_2_ptm recycle=4 plddt=0.950 ptm=0.869 rmsd_tol=0.229
+seed=14 model=model_3_ptm recycle=0 plddt=0.885 ptm=0.796
+seed=14 model=model_3_ptm recycle=1 plddt=0.933 ptm=0.861 rmsd_tol=0.647
+seed=14 model=model_3_ptm recycle=2 plddt=0.933 ptm=0.854 rmsd_tol=0.424
+seed=14 model=model_4_ptm recycle=0 plddt=0.919 ptm=0.845
+seed=14 model=model_4_ptm recycle=1 plddt=0.944 ptm=0.858 rmsd_tol=0.669
+seed=14 model=model_4_ptm recycle=2 plddt=0.950 ptm=0.863 rmsd_tol=0.204
+seed=14 model=model_5_ptm recycle=0 plddt=0.900 ptm=0.824
+seed=14 model=model_5_ptm recycle=1 plddt=0.955 ptm=0.882 rmsd_tol=0.776
+seed=14 model=model_5_ptm recycle=2 plddt=0.956 ptm=0.881 rmsd_tol=0.437
+seed=15 model=model_1_ptm recycle=0 plddt=0.745 ptm=0.688
+seed=15 model=model_1_ptm recycle=1 plddt=0.833 ptm=0.778 rmsd_tol=1.762
+seed=15 model=model_1_ptm recycle=2 plddt=0.952 ptm=0.878 rmsd_tol=3.677
+seed=15 model=model_1_ptm recycle=3 plddt=0.954 ptm=0.873 rmsd_tol=0.297
+seed=15 model=model_2_ptm recycle=0 plddt=0.821 ptm=0.737
+seed=15 model=model_2_ptm recycle=1 plddt=0.938 ptm=0.871 rmsd_tol=1.259
+seed=15 model=model_2_ptm recycle=2 plddt=0.932 ptm=0.852 rmsd_tol=0.560
+seed=15 model=model_2_ptm recycle=3 plddt=0.949 ptm=0.873 rmsd_tol=0.467
+seed=15 model=model_3_ptm recycle=0 plddt=0.748 ptm=0.701
+seed=15 model=model_3_ptm recycle=1 plddt=0.905 ptm=0.846 rmsd_tol=3.097
+seed=15 model=model_3_ptm recycle=2 plddt=0.937 ptm=0.863 rmsd_tol=0.546
+seed=15 model=model_3_ptm recycle=3 plddt=0.951 ptm=0.869 rmsd_tol=0.339
+seed=15 model=model_4_ptm recycle=0 plddt=0.873 ptm=0.806
+seed=15 model=model_4_ptm recycle=1 plddt=0.937 ptm=0.863 rmsd_tol=1.702
+seed=15 model=model_4_ptm recycle=2 plddt=0.947 ptm=0.862 rmsd_tol=0.558
+seed=15 model=model_4_ptm recycle=3 plddt=0.954 ptm=0.863 rmsd_tol=0.219
+seed=15 model=model_5_ptm recycle=0 plddt=0.950 ptm=0.878
+seed=15 model=model_5_ptm recycle=1 plddt=0.953 ptm=0.870 rmsd_tol=0.565
+seed=15 model=model_5_ptm recycle=2 plddt=0.960 ptm=0.880 rmsd_tol=0.496
