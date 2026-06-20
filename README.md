@@ -2,14 +2,6 @@
 
 Benchmarking dataset and analysis scripts for comparing generative AI structural ensemble methods against molecular dynamics simulations on T4 Lysozyme (T4L).
 
-This repository accompanies the manuscript:
-
-> **Accelerated sampling of protein dynamics using BioEmu augmented molecular simulation**  
-> Soumendranath Bhakat, Eva-Maria Strauch  
-> *Journal of Chemical Information and Modeling* (under review, ms. ID: ci-2026-01000z)
-
----
-
 ## Overview
 
 T4 Lysozyme (T4L) is a well-characterized benchmark system for protein conformational sampling, with experimentally documented open/closed domain motions. This repository provides structural ensembles, analysis scripts, and Jupyter notebooks to reproduce the conformational heterogeneity comparisons reported in the manuscript.
@@ -119,7 +111,7 @@ python locking_cord.py \
 
 Optional flags: `--res60`, `--res67`, `--res4` to override default PDB residue numbers if needed (e.g. for non-standard numbering).
 
-### `distance.py` (seeded-MD / unbiased-MD)
+### `distance.py` (Gen AI seeded-MD / unbiased-MD)
 
 Featurizes trajectories with the two Cα distance pairs and performs K-means clustering to select structurally diverse seed frames.
 
@@ -156,22 +148,6 @@ python combine.py \
 | `Analysis/analysis.ipynb` | Cross-method comparison of 2D distance distributions, locking coordinate histograms, RMSD analysis, and publication figures |
 | `Analysis/convergence.ipynb` | Convergence assessment of ensemble sampling across methods |
 
----
-
-## rMSA-AF2 Configuration
-
-The `rmsa/` directory contains the full ColabFold/AF2 run configuration. Key settings (`settings.txt`):
-
-- **Sequence**: T4L full-length (164 residues)
-- **MSA method**: MMseqs2 (unpaired + paired)
-- **Model**: `alphafold2_ptm`, all 5 models
-- **Recycles**: up to 6 per seed, with early stop tolerance 0.5 Å
-- **Protocol**: hallucination (dropout enabled, reduced MSA: 8 sequences + 16 extra)
-- **Templates**: none
-
-Per-seed pLDDT and ptm scores are logged in `rmsa/log.txt`.
-
----
 
 ## Dependencies
 
@@ -200,7 +176,6 @@ pip install msmbuilder
 | `.pdb` | Topology or ensemble frame |
 | `.npy` | Pre-computed distance or RMSD arrays |
 | `.pkl` | Locking coordinate arrays or cluster assignments (pickle protocol 2) |
-| `.npz` | BioEmu raw output batches (3 structures per file) |
 | `.a3m` | Multiple sequence alignment (ColabFold format) |
 | `.json` | Confrover ensemble metadata |
 
@@ -211,8 +186,7 @@ pip install msmbuilder
 If you use this dataset or scripts, please cite:
 
 ```
-Bhakat S, Strauch EM. Accelerated sampling of protein dynamics using 
-BioEmu augmented molecular simulation. 
-Journal of Chemical Information and Modeling (2026). 
-Manuscript ID: ci-2026-01000z
+Benchmarking generative AI and physics based molecular simulation for sampling conformational heterogeneity in T4 Lysozyme
+Soumendranath Bhakat
+bioRxiv 2026.05.10.724101; doi: https://doi.org/10.64898/2026.05.10.724101
 ```
